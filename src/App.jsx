@@ -12,7 +12,7 @@ const Contact =lazy(()=>import('./Pages/Contact.jsx'))
 const Wishlist =lazy(()=>import('./Pages/Wishlist.jsx'))
 const Cart =lazy(()=>import('./Pages/Cart.jsx'))
 const UserDetails =lazy(()=>import('./Pages/UserDetails.jsx'))
-const AllProducts =lazy(()=>import('./pages/AllProducts.jsx'))
+const AllProducts =lazy(()=>import('./Pages/AllProducts.jsx'))
 
 
 
