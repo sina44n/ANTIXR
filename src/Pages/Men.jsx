@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import MenHero_img from '../assets/images/MenHero_img.png'
-import ProductCard from '../components/ProductCard'
+import ProductCard from '../Components/ProductCard'
 import axios from 'axios'
 import { useNavigate } from 'react-router-dom'
 

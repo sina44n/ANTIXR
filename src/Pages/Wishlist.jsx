@@ -1,7 +1,7 @@
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useSelector } from 'react-redux'
-import ProductCard from '../components/ProductCard'
+import ProductCard from '../Components/ProductCard'
 import WishlistEmpty_img from '../assets/images/WishlistEmpty.png'
 
 
